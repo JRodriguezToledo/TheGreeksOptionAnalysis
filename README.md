@@ -48,7 +48,7 @@ pip install numpy pandas matplotlib scipy yfinance jupyter
 
 ### 3. Run the analysis
 No data file is required on disk: six of the seven figures are fully self-contained
-(closed-form formulas and Monte-Carlo simulations). The exception is `real_greeks.png, which downloads a live SPY options chain through `yfinance` and therefore
+(closed-form formulas and Monte-Carlo simulations). The exception is `real_greeks.png`, which downloads a live SPY options chain through `yfinance` and therefore
 needs an internet connection; if `yfinance` is unavailable, that single figure is skipped
 automatically and the other six still run. Pre-rendered copies of all seven figures are
 already included in the [`Figures/`](Figures) folder. To reproduce them, launch Jupyter and
